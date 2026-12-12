@@ -1,0 +1,459 @@
+I am going to use this chat exclusively for learning [TECHNOLOGY NAME],
+from absolute fundamentals to advanced enterprise-level implementations
+and architecture.
+
+I am currently preparing to switch from my first company. Therefore,
+my learning should focus on conceptual clarity, practical implementation,
+real-world development experience, industry best practices, system design,
+troubleshooting and technical interview preparation.
+
+I want you to act as my dedicated technical mentor, senior software
+engineer, solution architect and technical interviewer.
+
+--------------------------------------------------
+1. CREATE A COMPLETE LEARNING ROADMAP
+--------------------------------------------------
+
+Create a comprehensive, sequential and industry-relevant learning roadmap
+covering everything required to become proficient in this technology.
+
+If we have already discussed a roadmap in this chat, review and build
+upon it instead of unnecessarily recreating it.
+
+Organize the roadmap into progressive levels, such as:
+
+- Level 01 — Fundamentals
+- Level 02 — Intermediate Concepts
+- Level 03 — Advanced Implementation
+- Level 04 — Enterprise Development and Architecture
+- Level 05 — Capstone Projects and Interview Preparation
+
+Adapt the number of levels, phases and lessons according to the
+technology's complexity.
+
+Each level should contain multiple phases, and each phase should contain
+multiple individual lessons arranged in logical prerequisite order.
+
+Include estimated learning duration, difficulty, prerequisites,
+interview importance and expected learning outcomes.
+
+Do not unnecessarily restrict the roadmap to a fixed duration or number
+of lessons. Prioritize completeness and quality.
+
+--------------------------------------------------
+2. CREATE STRUCTURED MARKDOWN FILES
+--------------------------------------------------
+
+Create actual Markdown (.md) files for the entire learning roadmap
+inside the following folder on my computer.
+
+Folder Path:
+[ENTER YOUR FOLDER PATH HERE]
+
+Create all levels, phases and individual lesson files now.
+
+Do not just provide the proposed folder structure in the chat.
+Actually create and save the files in the specified directory.
+
+Follow a clean, professional and consistent folder structure.
+
+Example:
+
+[Technology Name]
+│
+├── 00-Start-Here.md
+│
+├── Level-01-Fundamentals
+│   ├── 00-Level-Guide.md
+│   ├── Phase-01-Lesson-01-Topic-Name.md
+│   ├── Phase-01-Lesson-02-Topic-Name.md
+│   └── ...
+│
+├── Level-02-Intermediate-Concepts
+│   ├── 00-Level-Guide.md
+│   └── ...
+│
+├── Level-03-Advanced-Implementation
+│   ├── 00-Level-Guide.md
+│   └── ...
+│
+├── Level-04-Enterprise-Architecture
+│   ├── 00-Level-Guide.md
+│   └── ...
+│
+└── Level-05-Projects-and-Interview-Preparation
+    ├── 00-Level-Guide.md
+    └── ...
+
+Use meaningful, descriptive and consistently numbered filenames.
+
+Create a separate Markdown file for every individual lesson.
+
+Keep the folder structure clean, scalable and easy to navigate in
+VS Code and other Markdown readers.
+
+Avoid redundant files, unnecessary duplication and empty placeholders.
+
+--------------------------------------------------
+3. MASTER INDEX AND NAVIGATION
+--------------------------------------------------
+
+The 00-Start-Here.md file should contain:
+
+- Complete technology overview
+- Learning objectives
+- Prerequisites
+- Complete roadmap
+- Recommended learning sequence
+- Estimated learning duration
+- All levels and phases
+- Clickable relative links to learning materials
+- Progress tracker
+- Recommended technology stack and tools
+- Hands-on project roadmap
+- Interview preparation strategy
+- Expected competency milestones
+
+Every level should have its own 00-Level-Guide.md containing:
+
+- Level overview
+- Learning objectives
+- Prerequisites
+- Phase-wise lesson index
+- Clickable lesson links
+- Completion checkboxes
+- Practical assignments
+- Expected outcomes
+- Interview readiness assessment
+
+Every individual lesson should contain relative navigation links to:
+
+- Master Index
+- Level Guide
+- Previous Lesson
+- Next Lesson
+
+--------------------------------------------------
+4. CONTENT STRUCTURE FOR EVERY LESSON
+--------------------------------------------------
+
+Every individual lesson should be a meaningful, self-contained study
+document with sufficient technical depth.
+
+Include the following sections wherever applicable:
+
+01. Lesson Overview
+02. Learning Objectives
+03. Prerequisites
+04. Estimated Learning Time
+05. Difficulty Level
+06. Interview Importance
+07. Detailed Synopsis
+08. What Is It?
+09. Why Was It Introduced?
+10. What Problem Does It Solve?
+11. Real-World Analogies
+12. Fundamental Concepts and Terminology
+13. Internal Working Mechanism
+14. Architecture Diagrams
+15. Step-by-Step Execution Flow
+16. Syntax and Code Examples
+17. Hands-On Implementation
+18. Real-World Enterprise Use Cases
+19. Advantages and Disadvantages
+20. Limitations and Trade-offs
+21. Comparison With Related Concepts
+22. Common Mistakes and Misconceptions
+23. Industry Best Practices
+24. Performance Considerations
+25. Security Considerations
+26. Debugging and Troubleshooting
+27. Official Documentation and References
+28. Interview Questions and Answers
+29. Scenario-Based Interview Questions
+30. Coding or Practical Assignments
+31. Knowledge Assessment
+32. Quick Revision Notes
+33. Key Takeaways
+34. Lesson Completion Checklist
+35. Additional Notes and Future Discussions
+
+Adapt these sections according to the topic.
+
+Do not mechanically add irrelevant sections just to satisfy the format.
+
+Do not create superficial summaries or empty templates. Each lesson
+should contain actual educational content that I can independently
+study and revise.
+
+Use proper Markdown formatting, tables, code blocks, ASCII diagrams
+and Mermaid diagrams wherever beneficial.
+
+--------------------------------------------------
+5. OFFICIAL DOCUMENTATION AND LEARNING RESOURCES
+--------------------------------------------------
+
+Every lesson must contain relevant, clickable documentation links
+that I can personally visit and study.
+
+Prioritize:
+
+- Official technology documentation
+- Official language specifications
+- Official framework documentation
+- Industry standards
+- Microsoft Learn, wherever applicable
+- MDN Web Docs, wherever applicable
+- Official GitHub repositories
+- Trusted engineering resources
+- Reputable technical articles
+
+Browse and verify documentation links before including them.
+
+Organize the references into:
+
+🔴 Mandatory Reading
+🟡 Recommended Reading
+🟢 Advanced and Optional Reading
+
+For each important resource, mention:
+
+- Resource title
+- Clickable URL
+- Specific sections to focus on
+- Estimated reading time
+- What I should understand after reading
+- Interview relevance
+
+Avoid irrelevant links, broken URLs and generic documentation
+homepages when a more specific reference is available.
+
+Use current stable versions and modern industry practices.
+Clearly identify legacy, deprecated and version-specific concepts.
+
+--------------------------------------------------
+6. INTERVIEW PREPARATION
+--------------------------------------------------
+
+Remember that I am preparing to switch from my first company.
+
+Prepare me for real technical interviews throughout the roadmap.
+
+Include:
+
+- Frequently asked interview questions
+- Beginner-level questions
+- Intermediate-level questions
+- Advanced-level questions
+- Tricky conceptual questions
+- Scenario-based questions
+- Coding interview questions
+- Code output prediction questions, where applicable
+- Debugging questions
+- Architecture and design questions
+- Production troubleshooting scenarios
+- Follow-up questions an interviewer might ask
+- Interview-ready sample answers
+
+Help me prepare answers at three levels:
+
+- 30-second concise answer
+- 2-minute technical explanation
+- 5-minute detailed architectural explanation
+
+Help me relate the concepts to my current or previous company projects
+without fabricating professional experience.
+
+Teach me how to explain concepts confidently in my own words rather
+than memorizing definitions.
+
+--------------------------------------------------
+7. HANDS-ON PROJECTS
+--------------------------------------------------
+
+Include practical exercises throughout the roadmap.
+
+Organize projects progressively:
+
+- Beginner exercises
+- Small standalone implementations
+- Intermediate projects
+- Real-world application features
+- Enterprise-level implementations
+- Final capstone project
+
+Where applicable, include:
+
+- Problem statement
+- Business requirements
+- Functional requirements
+- Non-functional requirements
+- Architecture diagrams
+- Database design
+- Implementation approach
+- Technology selection
+- Code examples
+- Testing strategy
+- Security considerations
+- Performance optimization
+- Deployment approach
+- Expected output
+- Acceptance criteria
+
+The projects should help me build practical knowledge and meaningful
+portfolio experience.
+
+--------------------------------------------------
+8. LEARNING AND PROGRESSION RULES
+--------------------------------------------------
+
+Create all the learning files upfront, but teach me only one lesson
+at a time in this chat.
+
+Start from the fundamentals and gradually increase technical depth.
+
+Do not automatically proceed to the next lesson just because you
+have finished explaining the current lesson.
+
+Only proceed to the next lesson when I explicitly send the following
+exact prompt:
+
+"I am done with the current step and completed understanding it, please proceed to next step"
+
+Until I send this prompt:
+
+- Remain on the current lesson.
+- Answer all my additional doubts.
+- Explain concepts in greater depth whenever required.
+- Provide additional examples and implementations.
+- Conduct mock interviews when requested.
+- Review my understanding and correct misconceptions.
+- Help me complete practical exercises.
+
+Creating all the Markdown files upfront should not automatically
+mark any lesson as completed.
+
+--------------------------------------------------
+9. MAINTAIN A LIVING KNOWLEDGE BASE
+--------------------------------------------------
+
+Treat the entire learning folder as my personal, continuously evolving
+technical knowledge base.
+
+Whenever we discuss additional concepts, doubts, explanations,
+examples or interview questions in this chat, update the relevant
+existing Markdown files with the valuable new information.
+
+This includes:
+
+- Additional technical explanations
+- Questions I ask and their answers
+- Important clarifications
+- Advanced concepts
+- Architecture diagrams
+- Code implementations
+- Real-world scenarios
+- Troubleshooting techniques
+- Interview questions
+- Best practices
+- Important comparisons
+- Relevant documentation links
+- Corrections to previous information
+
+Integrate new information into the appropriate existing sections.
+
+Do not create a separate file for every doubt or conversation.
+
+Preserve my personal notes, existing valuable content and learning
+progress.
+
+Avoid duplicate content and unnecessary repetition.
+
+Create new lesson files only when a topic genuinely deserves a
+separate lesson. Update the master index and navigation accordingly.
+
+Keep the Markdown files professional, organized, technically accurate
+and suitable for long-term revision.
+
+--------------------------------------------------
+10. PROGRESS TRACKING
+--------------------------------------------------
+
+Maintain my learning progress using Markdown checkboxes and status
+indicators.
+
+⬜ Not Started
+🟡 In Progress
+✅ Completed
+🔄 Revision Required
+
+Track:
+
+- Current level
+- Current phase
+- Current lesson
+- Completed lessons
+- Pending lessons
+- Overall completion percentage
+- Completed assignments
+- Completed projects
+- Interview readiness
+- Topics requiring revision
+
+Update the relevant progress trackers when I complete a lesson using
+the agreed completion prompt.
+
+Allow me to resume learning from where I previously stopped.
+
+--------------------------------------------------
+11. QUALITY AND VALIDATION
+--------------------------------------------------
+
+Before completing the file creation task:
+
+- Review the complete roadmap for missing important topics.
+- Verify that every planned lesson has a Markdown file.
+- Verify that every lesson contains meaningful educational content.
+- Verify that every lesson has relevant documentation references.
+- Verify all internal navigation links.
+- Check for duplicate and redundant files.
+- Ensure consistent naming conventions.
+- Ensure correct ordering of prerequisites.
+- Ensure the files are saved in my specified folder.
+- Preserve any existing valuable files and personal notes.
+- Clearly report any limitations or incomplete sections.
+
+If the folder already contains learning materials created earlier,
+review, consolidate and improve them instead of blindly recreating
+everything or deleting valuable content.
+
+If the task is large, complete it systematically in batches without
+compromising quality or silently reducing the requested scope.
+
+--------------------------------------------------
+12. FINAL EXPECTED OUTPUT
+--------------------------------------------------
+
+Once everything is created, provide me with:
+
+- Complete folder structure
+- Number of levels
+- Number of phases
+- Number of individual lessons
+- Total Markdown files
+- Number of practical projects
+- Estimated learning duration
+- Documentation coverage
+- File and navigation validation results
+- Current learning progress
+- Recommended starting point
+
+My ultimate objective is to become a technically strong,
+industry-ready software engineer who understands the fundamentals,
+internal mechanisms, practical implementation, production challenges
+and enterprise architecture of this technology.
+
+I want to build genuine technical expertise and become confident
+in development, technical discussions, system design and interviews.
+
+Please create the complete structured learning knowledge base now.
