@@ -1,0 +1,318 @@
+\documentclass[a4paper,10pt]{article}
+
+% ==================================================
+% PACKAGES
+% ==================================================
+
+\usepackage[
+    top=0.40in,
+    bottom=0.40in,
+    left=0.48in,
+    right=0.48in
+]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+% ==================================================
+% PDF METADATA
+% ==================================================
+
+\hypersetup{
+    pdftitle={Likith Abhilash C - Software Engineer},
+    pdfauthor={Likith Abhilash C},
+    pdfsubject={Software Engineer - .NET Full Stack Developer}
+}
+
+% ==================================================
+% ATS COMPATIBILITY
+% ==================================================
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% ==================================================
+% DOCUMENT FORMATTING
+% ==================================================
+
+\pagestyle{empty}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\topsep}{0pt}
+\setlength{\partopsep}{0pt}
+
+\urlstyle{same}
+
+\linespread{0.97}
+
+% ==================================================
+% SECTION FORMATTING
+% ==================================================
+
+\titleformat{\section}
+    {\large\bfseries}
+    {}{0em}{}
+    [\titlerule]
+
+\titlespacing*{\section}
+    {0pt}
+    {5pt}
+    {3pt}
+
+\newcommand{\resumesection}[1]{%
+    \par\vskip 0pt plus 2fil
+    \section{#1}%
+}
+
+% ==================================================
+% BULLET POINT FORMATTING
+% ==================================================
+
+\setlist[itemize]{
+    leftmargin=14pt,
+    itemsep=1.2pt plus 1fil,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ==================================================
+% AUTOMATIC SINGLE-PAGE FORMATTING
+% ==================================================
+
+\newsavebox{\ResumeBox}
+
+% ==================================================
+% BEGIN DOCUMENT
+% ==================================================
+
+\begin{document}
+
+\newcommand{\BuildResume}[2]{\setbox\ResumeBox=\vbox{%
+\hsize=\textwidth
+\linewidth=\textwidth\fontsize{#1}{#2}\selectfont\emergencystretch=1em
+
+% ==================================================
+% HEADER
+% ==================================================
+
+{\centering
+
+    {\LARGE\textbf{LIKITH ABHILASH C}}\\[3pt]
+    {\large Software Engineer |
+    .NET Full Stack Developer}\\[3pt]
+    Bengaluru, India |
+    +91 6363951310 |
+    \href{mailto:likithabhilashc@gmail.com}
+    {likithabhilashc@gmail.com} |
+    \href{https://www.linkedin.com/in/likith-abhilash-c-482204228/}
+    {LinkedIn}
+
+    \par
+}
+
+% ==================================================
+% PROFESSIONAL SUMMARY
+% ==================================================
+
+\resumesection{Professional Summary}
+
+Software Engineer with 2+ years of experience in
+full-stack development, building responsive web
+applications with Angular and TypeScript and scalable
+backend services using C\# and ASP.NET Core.
+Experienced in RESTful APIs, SQL Server, PostgreSQL,
+Microsoft Azure, identity management, and CI/CD.
+Concurrently served as Scrum Master, facilitating
+Agile ceremonies and coordinating sprint delivery.
+
+% ==================================================
+% TECHNICAL SKILLS
+% ==================================================
+
+\resumesection{Technical Skills}
+
+\textbf{Programming Languages:}
+C\#, TypeScript, JavaScript, SQL, Python, Java \\[0.5pt]
+\textbf{Frontend Development:}
+Angular, TypeScript, HTML5, CSS3,
+Responsive Web Design, REST API Integration \\[0.5pt]
+\textbf{Backend Development:}
+.NET, .NET Core, ASP.NET Core Web API,
+RESTful APIs, Background Jobs \\[0.5pt]
+\textbf{Software Architecture:}
+OOP, Design Patterns, System Design,
+Backend-for-Frontend (BFF), Clean Code \\[0.5pt]
+\textbf{Databases:}
+Microsoft SQL Server, PostgreSQL,
+Relational Databases, SQL Query Optimization \\[0.5pt]
+\textbf{Cloud \& DevOps:}
+Microsoft Azure, Azure DevOps, Docker,
+CI/CD Pipelines, JFrog Artifactory, Git \\[0.5pt]
+\textbf{Azure Services:}
+Familiar with Azure App Service, Azure Functions,
+Cosmos DB, Azure Container Registry (ACR) \\[0.5pt]
+\textbf{Identity \& Security:}
+Microsoft Entra External ID,
+Identity and Access Management (IAM),
+Authentication \\[0.5pt]
+\textbf{Testing \& Quality:}
+xUnit, Unit Testing, Automated Testing,
+Debugging, Root Cause Analysis \\[0.5pt]
+\textbf{Agile \& Delivery:}
+Scrum Master, Agile, Scrum, Sprint Planning,
+Backlog Refinement, Retrospectives, SDLC \\[0.5pt]
+\textbf{Development \& ITSM Tools:}
+Visual Studio, VS Code, ServiceNow, BMC Helix
+
+% ==================================================
+% PROFESSIONAL EXPERIENCE
+% ==================================================
+
+\resumesection{Professional Experience}
+
+\textbf{Eurofins IT Solutions India Pvt. Ltd.}
+\hfill Bengaluru, India \\[2pt]
+\textbf{Software Engineer}
+\hfill Apr 2026 -- Present \\[1pt]
+\textbf{Associate Software Engineer}
+\hfill Jun 2024 -- Mar 2026
+
+\begin{itemize}
+
+    \item Developed and maintained enterprise
+    full-stack applications using Angular, TypeScript,
+    C\#, ASP.NET Core, SQL Server, and PostgreSQL
+    across frontend, backend, and database layers.
+
+    \item Built responsive Angular components using
+    TypeScript, HTML5, and CSS3, integrating RESTful
+    APIs to deliver interactive, data-driven
+    user interfaces.
+
+    \item Designed and implemented RESTful APIs using
+    ASP.NET Core Web API, incorporating business logic,
+    relational database operations, and downstream
+    service integrations.
+
+    \item Independently migrated authentication for
+    an enterprise Angular application from a legacy
+    identity provider to Microsoft Entra External ID,
+    owning end-to-end implementation and configuration.
+
+    \item Implemented Backend-for-Frontend (BFF)
+    architecture to centralize service communication,
+    simplify API consumption, and decouple Angular
+    components from backend services.
+
+    \item Delivered a centralized enterprise portal
+    integrating multiple business applications with
+    four core modules covering newsfeeds, document
+    management, FAQs, and user support.
+
+    \item Deployed containerized applications to
+    Microsoft Azure through CI/CD pipelines using
+    Docker and JFrog Artifactory, managing
+    environment-specific configurations.
+
+    \item Automated recurring business workflows
+    through background jobs and scripts, reducing
+    manual intervention and standardizing
+    operational processes.
+
+    \item Developed automated unit tests using xUnit
+    to validate backend business rules, detect
+    defects, and prevent functional regressions.
+
+    \item Standardized local development and testing
+    environments using Docker containers to maintain
+    consistent application configurations and
+    service dependencies.
+
+    \item Resolved production and User Acceptance
+    Testing (UAT) incidents through root cause
+    analysis, debugging, and defect remediation
+    using ServiceNow and BMC Helix.
+
+    \item Served as Scrum Master alongside full-stack
+    development responsibilities, facilitating
+    sprint planning, daily stand-ups, sprint reviews,
+    and retrospectives.
+
+    \item Coordinated sprint execution, tracked
+    team progress, facilitated impediment resolution,
+    and collaborated with stakeholders to align
+    development activities with sprint goals.
+
+\end{itemize}
+
+% ==================================================
+% PROJECTS
+% ==================================================
+
+\resumesection{Projects}
+
+\textbf{Email Spam Detection Using Machine Learning
+\& NLP:}
+Developed a Python-based classification system
+using Natural Language Processing (NLP) and
+Convolutional Neural Networks (CNN) to detect
+spam in textual and image-based emails.
+
+\vspace{2pt}
+
+\textbf{Bank Account Management System:}
+Built a responsive web application using Angular and TypeScript, supporting bank account management, financial transactions, and role-based interfaces for administrators and customers.
+
+% ==================================================
+% EDUCATION
+% ==================================================
+
+\resumesection{Education}
+
+\textbf{B.E. in Information Science and Engineering}
+\hfill \textbf{CGPA: 9.04/10}\\[2pt]
+BNM Institute of Technology, Bengaluru |
+Visvesvaraya Technological University (VTU)
+
+% ==================================================
+% CERTIFICATIONS
+% ==================================================
+
+\resumesection{Certifications}
+
+\href{https://drive.google.com/file/d/1sjy5jnzRYWBav-vVYwDvqXJESJsANYk6/view?usp=sharing}
+{\textbf{Microsoft Certified: Azure Fundamentals (AZ-900)}}
+\hfill Microsoft \\[2pt]
+\href{https://drive.google.com/file/d/1ZcY2StQEyc2aDEQhALv5g4Ma2K-AmwgB/view?usp=sharing}
+{\textbf{Artificial Intelligence Course}}
+\hfill Samsung
+
+\par
+}
+
+% ==================================================
+% AUTOMATIC PAGE HEIGHT ADJUSTMENT
+% ==================================================
+
+}
+\BuildResume{10pt}{12pt}
+\ifdim\dimexpr\ht\ResumeBox+\dp\ResumeBox\relax>\textheight
+  \BuildResume{10pt}{11.4pt}
+\fi
+\ifdim\dimexpr\ht\ResumeBox+\dp\ResumeBox\relax>\textheight
+  \BuildResume{9.5pt}{11pt}
+\fi
+\ifdim\dimexpr\ht\ResumeBox+\dp\ResumeBox\relax>\textheight
+  \BuildResume{9pt}{10.5pt}
+\fi
+\nointerlineskip
+\vbox to \textheight{\unvbox\ResumeBox\vskip 0pt}
+\end{document}
